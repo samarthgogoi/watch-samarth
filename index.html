@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Amazing World of Watches</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #f5eedc;
+            color: #3e2c1c;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #382416, #79512b);
+            color: #fff4d6;
+            text-align: center;
+            padding: 35px 15px;
+            border-bottom: 5px solid #c6a15b;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 19px;
+            font-style: italic;
+            margin: 10px 0 0;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #fffaf0;
+            border: 2px solid #c6a15b;
+            border-radius: 12px;
+            padding: 22px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+
+        .card h2 {
+            text-align: center;
+            color: #79512b;
+            font-size: 26px;
+            margin-top: 0;
+            border-bottom: 2px solid #c6a15b;
+            padding-bottom: 10px;
+        }
+
+        .watch-image {
+            width: 100%;
+            height: 280px;
+            object-fit: contain;
+            background-color: #f5eedc;
+            border: 1px solid #c6a15b;
+            border-radius: 8px;
+        }
+
+        .image-caption {
+            text-align: center;
+            font-style: italic;
+            color: #79512b;
+            margin-top: 8px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 14px;
+        }
+
+        .fun-fact {
+            background-color: #f2e2b9;
+            border-left: 5px solid #b88a35;
+            border-radius: 6px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .fun-fact h3 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: #79512b;
+        }
+
+        .fun-fact p {
+            margin: 0;
+        }
+
+        .conclusion {
+            background-color: #fffaf0;
+            border: 2px solid #c6a15b;
+            border-radius: 12px;
+            margin-top: 25px;
+            padding: 22px;
+            text-align: center;
+        }
+
+        .conclusion h2 {
+            color: #79512b;
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: #382416;
+            color: #fff4d6;
+            text-align: center;
+            padding: 20px;
+            margin-top: 25px;
+            border-top: 4px solid #c6a15b;
+        }
+
+        @media (max-width: 700px) {
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .watch-image {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>The Amazing World of Watches</h1>
+    <p>From Ancient Timekeeping to Watches We Wear Today</p>
+</header>
+
+<div class="container">
+
+    <div class="intro">
+        Discover how timekeeping has evolved from simple
+        sundials to modern smartwatches.
+    </div>
+
+    <div class="comparison">
+
+        <!-- WATCHES IN THE PAST -->
+
+        <section class="card">
+
+            <h2>Watches in the Past</h2>
+
+            <img src="past-watch.jpg"
+                 alt="Watch from the past"
+                 class="watch-image">
+
+            <p class="image-caption">
+                A Glimpse into the Past
+            </p>
+
+            <p>
+                Before watches existed, people used the
+                sun and shadows to estimate the time.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Sundials:</strong>
+                    Ancient people used shadows to tell time.
+                    They could not work at night.
+                </li>
+
+                <li>
+                    <strong>Pocket Watches:</strong>
+                    Developed in the 1500s, these were
+                    small enough to carry in pockets.
+                </li>
+
+                <li>
+                    <strong>Mechanical Watches:</strong>
+                    They used tiny gears and springs
+                    to measure time.
+                </li>
+
+                <li>
+                    <strong>Early Wristwatches:</strong>
+                    They became popular during the 1900s.
+                </li>
+            </ul>
+
+            <div class="fun-fact">
+                <h3>💡 Fun Fact</h3>
+
+                <p>
+                    Some early watches were so inaccurate
+                    that they could gain or lose several
+                    minutes in a day!
+                </p>
+            </div>
+
+        </section>
+
+        <!-- WATCHES IN THE PRESENT -->
+
+        <section class="card">
+
+            <h2>Watches in the Present</h2>
+
+            <img src="present-watch.jpg"
+                 alt="Modern watch"
+                 class="watch-image">
+
+            <p class="image-caption">
+                A Glimpse into the Present
+            </p>
+
+            <p>
+                Today, watches are much more than just
+                timekeeping devices. They are smarter,
+                more accurate and more useful!
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Analog Watches:</strong>
+                    Show time using moving hands.
+                </li>
+
+                <li>
+                    <strong>Digital Watches:</strong>
+                    Display time using electronic numbers.
+                </li>
+
+                <li>
+                    <strong>Smartwatches:</strong>
+                    Can show notifications, track steps
+                    and measure heart rate.
+                </li>
+
+                <li>
+                    <strong>Solar-Powered Watches:</strong>
+                    Use light energy to charge their batteries.
+                </li>
+
+                <li>
+                    <strong>Sports Watches:</strong>
+                    Help people track activities such as
+                    running and swimming.
+                </li>
+            </ul>
+
+            <div class="fun-fact">
+                <h3>💡 Fun Fact</h3>
+
+                <p>
+                    Some smartwatches can detect when a
+                    person has fallen and send an
+                    emergency alert!
+                </p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <section class="conclusion">
+
+        <h2>The Evolution of Timekeeping</h2>
+
+        <p>
+            From sundials and mechanical watches to modern
+            smartwatches, timekeeping has undergone an
+            amazing transformation. Watches remind us of
+            how technology has evolved over generations.
+        </p>
+
+    </section>
+
+</div>
+
+<footer>
+    <strong>My Heritage Collection</strong>
+    <p>Exploring the Past • Understanding the Present</p>
+</footer>
+
+</body>
+</html>
